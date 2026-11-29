@@ -1,87 +1,39 @@
 # H3-Earth-State Full Situational Briefing
-Generated UTC: 2026-11-28T23:15:50.560208+00:00
-Active Anomaly Pool: 10 | Active Task Pool: 10
+Generated UTC: 2026-11-29T05:11:44.337237+00:00
+Active Anomaly Pool: 4 | Active Task Pool: 4
 
 ## Current High-Priority Autonomous Directives
-### [P0_CRITICAL] task_861616967ffffff_20261128
-- **Target Hexagon:** `861616967ffffff`
+### [P2_ELEVATED] task_8673b2adfffffff_20261129
+- **Target Hexagon:** `8673b2adfffffff`
 - **Anomaly Type:** Major Seismic Event
 - **Affected Infrastructure:** Remote
-- **Objective:** INITIATE RAPID SEISMIC RESPONSE: Confirm structural integrity of critical infrastructure near [unpopulated/remote region] (Hexagon: 861616967ffffff). Magnitude 6.7 detected. Task high-resolution Synthetic Aperture Radar (SAR) pass.
-- **Required Capabilities:** `structural_damage_assessment, emergency_dispatch, orbital_radar_tasking`
-
-### [P0_CRITICAL] task_86161696fffffff_20261128
-- **Target Hexagon:** `86161696fffffff`
-- **Anomaly Type:** Major Seismic Event
-- **Affected Infrastructure:** Remote
-- **Objective:** INITIATE RAPID SEISMIC RESPONSE: Confirm structural integrity of critical infrastructure near [unpopulated/remote region] (Hexagon: 86161696fffffff). Magnitude 6.7 detected. Task high-resolution Synthetic Aperture Radar (SAR) pass.
-- **Required Capabilities:** `structural_damage_assessment, emergency_dispatch, orbital_radar_tasking`
-
-### [P0_CRITICAL] task_8629a5647ffffff_20261128
-- **Target Hexagon:** `8629a5647ffffff`
-- **Anomaly Type:** Major Seismic Event
-- **Affected Infrastructure:** Lighthouse Café, Hermosa Beach Pier, Bijou Theater (Hermosa Beach), Old Salt Lake, Hermosa Beach, California
-- **Objective:** INITIATE RAPID SEISMIC RESPONSE: Confirm structural integrity of critical infrastructure near [Lighthouse Café, Hermosa Beach Pier, Bijou Theater (Hermosa Beach)] (Hexagon: 8629a5647ffffff). Magnitude 5.01 detected. Task high-resolution Synthetic Aperture Radar (SAR) pass.
-- **Required Capabilities:** `structural_damage_assessment, emergency_dispatch, orbital_radar_tasking`
-
-### [P2_ELEVATED] task_86ba206efffffff_20261128
-- **Target Hexagon:** `86ba206efffffff`
-- **Anomaly Type:** Major Seismic Event
-- **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 86ba206efffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 8673b2adfffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
 - **Required Capabilities:** `telemetry_verification, sensor_recalibration`
 
-### [P2_ELEVATED] task_864060a67ffffff_20261128
-- **Target Hexagon:** `864060a67ffffff`
+### [P2_ELEVATED] task_869e00d17ffffff_20261129
+- **Target Hexagon:** `869e00d17ffffff`
 - **Anomaly Type:** Major Seismic Event
 - **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 864060a67ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 869e00d17ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
 - **Required Capabilities:** `telemetry_verification, sensor_recalibration`
 
-### [P2_ELEVATED] task_8673b2aa7ffffff_20261128
-- **Target Hexagon:** `8673b2aa7ffffff`
+### [P2_ELEVATED] task_86ba206e7ffffff_20261129
+- **Target Hexagon:** `86ba206e7ffffff`
 - **Anomaly Type:** Major Seismic Event
 - **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 8673b2aa7ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 86ba206e7ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
 - **Required Capabilities:** `telemetry_verification, sensor_recalibration`
 
-### [P2_ELEVATED] task_8673b3da7ffffff_20261128
-- **Target Hexagon:** `8673b3da7ffffff`
+### [P2_ELEVATED] task_864a26dafffffff_20261129
+- **Target Hexagon:** `864a26dafffffff`
 - **Anomaly Type:** Major Seismic Event
 - **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 8673b3da7ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
-- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
-
-### [P2_ELEVATED] task_86b35232fffffff_20261128
-- **Target Hexagon:** `86b35232fffffff`
-- **Anomaly Type:** Major Seismic Event
-- **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 86b35232fffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
-- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
-
-### [P2_ELEVATED] task_861388c17ffffff_20261128
-- **Target Hexagon:** `861388c17ffffff`
-- **Anomaly Type:** Major Seismic Event
-- **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 861388c17ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
-- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
-
-### [P2_ELEVATED] task_86ba2062fffffff_20261128
-- **Target Hexagon:** `86ba2062fffffff`
-- **Anomaly Type:** Major Seismic Event
-- **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 86ba2062fffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 864a26dafffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
 - **Required Capabilities:** `telemetry_verification, sensor_recalibration`
 
 ## Active Physical & Political Disruptions
 
-- `861616967ffffff` | **Major Seismic Event** | Quake: M6.7 | Thermal: 0.0 MW | Human Events: 0
-- `86ba206efffffff` | **Major Seismic Event** | Quake: M5.5 | Thermal: 0.0 MW | Human Events: 0
-- `864060a67ffffff` | **Major Seismic Event** | Quake: M5.1 | Thermal: 0.0 MW | Human Events: 0
-- `8673b2aa7ffffff` | **Major Seismic Event** | Quake: M5.1 | Thermal: 0.0 MW | Human Events: 0
-- `8673b3da7ffffff` | **Major Seismic Event** | Quake: M5.2 | Thermal: 0.0 MW | Human Events: 0
-- `86b35232fffffff` | **Major Seismic Event** | Quake: M5.2 | Thermal: 0.0 MW | Human Events: 0
-- `86161696fffffff` | **Major Seismic Event** | Quake: M6.7 | Thermal: 0.0 MW | Human Events: 0
-- `861388c17ffffff` | **Major Seismic Event** | Quake: M5.1 | Thermal: 0.0 MW | Human Events: 0
-- `8629a5647ffffff` | **Major Seismic Event** | Quake: M5.01 | Thermal: 0.0 MW | Human Events: 0
-- `86ba2062fffffff` | **Major Seismic Event** | Quake: M5.2 | Thermal: 0.0 MW | Human Events: 0
+- `8673b2adfffffff` | **Major Seismic Event** | Quake: M5.4 | Thermal: 0.0 MW | Human Events: 0
+- `869e00d17ffffff` | **Major Seismic Event** | Quake: M5.1 | Thermal: 0.0 MW | Human Events: 0
+- `86ba206e7ffffff` | **Major Seismic Event** | Quake: M5.1 | Thermal: 0.0 MW | Human Events: 0
+- `864a26dafffffff` | **Major Seismic Event** | Quake: M5.0 | Thermal: 0.0 MW | Human Events: 0
