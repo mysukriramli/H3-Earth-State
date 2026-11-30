@@ -1,10 +1,10 @@
 {
-  "status": "HEALTHY",
-  "timestamp_utc": "2026-11-29T23:38:48Z",
+  "status": "DEGRADED",
+  "timestamp_utc": "2026-11-30T05:48:42Z",
   "upstream_providers": {
     "USGS_SEISMIC": true,
     "NASA_FIRMS": true,
-    "GDELT_GEOPOLITICAL": true
+    "GDELT_GEOPOLITICAL": false
   },
   "circuit_states": {
     "USGS_SEISMIC": "CLOSED",
