@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-05T15:04:58.797195+00:00",
+    "generated_at": "2026-12-05T23:45:14.681316+00:00",
     "schema_version": "1.1.0",
     "license": "CC-BY-4.0",
     "repository": "H3-Earth-State",
@@ -14,36 +14,36 @@
   },
   "artifacts": {
     "latest/world_state.json": {
-      "sha256": "7c90c88b0b0381d9b9acfb41f8e9861ae22802b84d48177361722a64ad0e9daf",
-      "size_bytes": 350070
+      "sha256": "9a387e4abe3057728d09fbc28f0a8c209292f425dc420ae2ad8c0d6761f5b714",
+      "size_bytes": 353452
     },
     "latest/anomalies.json": {
       "sha256": "a1e731b25167d71baac7c8e2972c1d0099281f9bd6d6325f5cd329da831f7c81",
       "size_bytes": 217
     },
     "latest/evals.jsonl": {
-      "sha256": "c7e258a79d09848f1634d2f19e50650aa44852e1866ec1608f59e080c3d33765",
+      "sha256": "5e2f8893a8bb3a39419dc13425accec14ded6e93cd24305f1b7c2b6b686cfafb",
       "size_bytes": 469
     },
     "latest/entities.jsonl": {
-      "sha256": "4462fd828c7765cf183bcdb7551cb6c8fedcf9c35f663d3fe450c5129c06ef44",
+      "sha256": "502722a16f7464610be22c69a531441b286dee4931af1668606ff0e47e7023e3",
       "size_bytes": 291
     },
     "latest/tasks.jsonl": {
-      "sha256": "e772f6836026d875e7e157cc68ccdeb7c66494cadb927eb80891e6d55dcf5dd0",
+      "sha256": "3e544fe090f7907b3c99bc594461f30e5c5af9e7db71810f6e41361b21cd77c3",
       "size_bytes": 683
     },
     "latest/embeddings.parquet": {
-      "sha256": "22197a30ce7333f2f2534da5ad9e037628720f5355b83ea06664e571924d096b",
-      "size_bytes": 17257
+      "sha256": "37bcc843ba6069ab44e5959216df555d63c5e639ae216bb8f58a435968956d56",
+      "size_bytes": 17380
     },
     "latest/health.json": {
-      "sha256": "05fb8d3fe13d16e5e32e0213e78c7c60e1702fe739d3e9e09ef5a8ebfb414198",
+      "sha256": "ecc6ed562a815e90c94593cc977d7b67ab6e50a7081530707bb4b1a1bc6b8641",
       "size_bytes": 330
     },
     "snapshots/year=2026/month=12/2026-12-05.parquet": {
-      "sha256": "1a71c56acaa8723c965daa2a4318b0fa3c4992ee2371757766915957cb52162c",
-      "size_bytes": 19651
+      "sha256": "b5d0f47c409343c1bd6de49bfeaebb7a9279f8d34251b5e1c0c1255acdfb65d9",
+      "size_bytes": 19809
     }
   }
 }
