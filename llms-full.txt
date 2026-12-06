@@ -1,15 +1,7 @@
 # H3-Earth-State Full Situational Briefing
-Generated UTC: 2026-12-05T23:45:14.612049+00:00
-Active Anomaly Pool: 1 | Active Task Pool: 1
+Generated UTC: 2026-12-06T05:28:51.327120+00:00
+Active Anomaly Pool: 0 | Active Task Pool: 0
 
 ## Current High-Priority Autonomous Directives
-### [P0_CRITICAL] task_86e2f30b7ffffff_20261205
-- **Target Hexagon:** `86e2f30b7ffffff`
-- **Anomaly Type:** Major Seismic Event
-- **Affected Infrastructure:** Remote
-- **Objective:** INITIATE RAPID SEISMIC RESPONSE: Confirm structural integrity of critical infrastructure near [unpopulated/remote region] (Hexagon: 86e2f30b7ffffff). Magnitude 6.1 detected. Task high-resolution Synthetic Aperture Radar (SAR) pass.
-- **Required Capabilities:** `structural_damage_assessment, emergency_dispatch, orbital_radar_tasking`
-
 ## Active Physical & Political Disruptions
 
-- `86e2f30b7ffffff` | **Major Seismic Event** | Quake: M6.1 | Thermal: 0.0 MW | Human Events: 0
