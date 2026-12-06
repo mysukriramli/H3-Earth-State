@@ -1,13 +1,27 @@
 # H3-Earth-State Full Situational Briefing
-Generated UTC: 2026-12-06T15:05:31.043018+00:00
-Active Anomaly Pool: 3 | Active Task Pool: 3
+Generated UTC: 2026-12-06T23:50:57.788538+00:00
+Active Anomaly Pool: 5 | Active Task Pool: 5
 
 ## Current High-Priority Autonomous Directives
-### [P2_ELEVATED] task_867693587ffffff_20261206
-- **Target Hexagon:** `867693587ffffff`
+### [P2_ELEVATED] task_869f0891fffffff_20261206
+- **Target Hexagon:** `869f0891fffffff`
 - **Anomaly Type:** Major Seismic Event
 - **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 867693587ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 869f0891fffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
+
+### [P2_ELEVATED] task_866cf28f7ffffff_20261206
+- **Target Hexagon:** `866cf28f7ffffff`
+- **Anomaly Type:** Major Seismic Event
+- **Affected Infrastructure:** Remote
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 866cf28f7ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
+
+### [P2_ELEVATED] task_869431867ffffff_20261206
+- **Target Hexagon:** `869431867ffffff`
+- **Anomaly Type:** Major Seismic Event
+- **Affected Infrastructure:** Remote
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 869431867ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
 - **Required Capabilities:** `telemetry_verification, sensor_recalibration`
 
 ### [P2_ELEVATED] task_868d828a7ffffff_20261206
@@ -17,15 +31,17 @@ Active Anomaly Pool: 3 | Active Task Pool: 3
 - **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 868d828a7ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
 - **Required Capabilities:** `telemetry_verification, sensor_recalibration`
 
-### [P2_ELEVATED] task_869f0891fffffff_20261206
-- **Target Hexagon:** `869f0891fffffff`
+### [P2_ELEVATED] task_867693587ffffff_20261206
+- **Target Hexagon:** `867693587ffffff`
 - **Anomaly Type:** Major Seismic Event
 - **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 869f0891fffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 867693587ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
 - **Required Capabilities:** `telemetry_verification, sensor_recalibration`
 
 ## Active Physical & Political Disruptions
 
-- `867693587ffffff` | **Major Seismic Event** | Quake: M5.6 | Thermal: 0.0 MW | Human Events: 0
-- `868d828a7ffffff` | **Major Seismic Event** | Quake: M5.6 | Thermal: 0.0 MW | Human Events: 0
 - `869f0891fffffff` | **Major Seismic Event** | Quake: M5.2 | Thermal: 0.0 MW | Human Events: 0
+- `866cf28f7ffffff` | **Major Seismic Event** | Quake: M5.0 | Thermal: 0.0 MW | Human Events: 0
+- `869431867ffffff` | **Major Seismic Event** | Quake: M5.2 | Thermal: 0.0 MW | Human Events: 0
+- `868d828a7ffffff` | **Major Seismic Event** | Quake: M5.6 | Thermal: 0.0 MW | Human Events: 0
+- `867693587ffffff` | **Major Seismic Event** | Quake: M5.6 | Thermal: 0.0 MW | Human Events: 0
