@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-09T09:11:31.874395+00:00",
+    "generated_at": "2026-12-10T02:13:17.607287+00:00",
     "schema_version": "1.1.0",
     "license": "CC-BY-4.0",
     "repository": "H3-Earth-State",
@@ -14,8 +14,8 @@
   },
   "artifacts": {
     "latest/world_state.json": {
-      "sha256": "319509bbd6147371842fd43528d4a9a997008176e5543389be4435ab663de79a",
-      "size_bytes": 380352
+      "sha256": "a898aa2eb4b4886e31be882252c356deaeaf23cc14f14ad81dbcd0f33c50753b",
+      "size_bytes": 386101
     },
     "latest/anomalies.json": {
       "sha256": "b45c681534d92e14f44e6f5577b0701bd30dc73726b1f68a68cb4bbeca87093c",
@@ -38,12 +38,12 @@
       "size_bytes": 18327
     },
     "latest/health.json": {
-      "sha256": "0a7ae8feba8baa4364a0870e50ada4fb8043f00ae25039743d2548940153cc28",
+      "sha256": "ad0aed52cd420e14ef91467e0c57da4176cc88b3ce5d8dfe1480208e1838477d",
       "size_bytes": 330
     },
-    "snapshots/year=2026/month=12/2026-12-09.parquet": {
-      "sha256": "3723fadac16437a4002233f1e0b7538b21d076ca6d1c06dc331dc70c391c13aa",
-      "size_bytes": 20869
+    "snapshots/year=2026/month=12/2026-12-10.parquet": {
+      "sha256": "8ec8998c310564d211bc146740f0441e3a0c237538232ccd53c64b908ab822df",
+      "size_bytes": 21141
     }
   }
 }
