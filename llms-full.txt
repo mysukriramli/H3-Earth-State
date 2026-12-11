@@ -1,23 +1,31 @@
 # H3-Earth-State Full Situational Briefing
-Generated UTC: 2026-12-10T21:52:17.236008+00:00
-Active Anomaly Pool: 2 | Active Task Pool: 2
+Generated UTC: 2026-12-11T13:19:43.506931+00:00
+Active Anomaly Pool: 3 | Active Task Pool: 3
 
 ## Current High-Priority Autonomous Directives
-### [P2_ELEVATED] task_869a2321fffffff_20261210
-- **Target Hexagon:** `869a2321fffffff`
+### [P0_CRITICAL] task_860c2d8cfffffff_20261211
+- **Target Hexagon:** `860c2d8cfffffff`
+- **Anomaly Type:** Major Seismic Event
+- **Affected Infrastructure:** Minto, Alaska, Minto Al Wright Airport
+- **Objective:** INITIATE RAPID SEISMIC RESPONSE: Confirm structural integrity of critical infrastructure near [Minto, Alaska, Minto Al Wright Airport] (Hexagon: 860c2d8cfffffff). Magnitude 5.2 detected. Task high-resolution Synthetic Aperture Radar (SAR) pass.
+- **Required Capabilities:** `structural_damage_assessment, emergency_dispatch, orbital_radar_tasking`
+
+### [P2_ELEVATED] task_862e18b27ffffff_20261211
+- **Target Hexagon:** `862e18b27ffffff`
 - **Anomaly Type:** Major Seismic Event
 - **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 869a2321fffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 862e18b27ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
 - **Required Capabilities:** `telemetry_verification, sensor_recalibration`
 
-### [P2_ELEVATED] task_8694663a7ffffff_20261210
-- **Target Hexagon:** `8694663a7ffffff`
+### [P2_ELEVATED] task_86768295fffffff_20261211
+- **Target Hexagon:** `86768295fffffff`
 - **Anomaly Type:** Major Seismic Event
 - **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 8694663a7ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 86768295fffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
 - **Required Capabilities:** `telemetry_verification, sensor_recalibration`
 
 ## Active Physical & Political Disruptions
 
-- `869a2321fffffff` | **Major Seismic Event** | Quake: M5.1 | Thermal: 0.0 MW | Human Events: 0
-- `8694663a7ffffff` | **Major Seismic Event** | Quake: M5.1 | Thermal: 0.0 MW | Human Events: 0
+- `862e18b27ffffff` | **Major Seismic Event** | Quake: M5.0 | Thermal: 0.0 MW | Human Events: 0
+- `86768295fffffff` | **Major Seismic Event** | Quake: M5.0 | Thermal: 0.0 MW | Human Events: 0
+- `860c2d8cfffffff` | **Major Seismic Event** | Quake: M5.2 | Thermal: 0.0 MW | Human Events: 0
