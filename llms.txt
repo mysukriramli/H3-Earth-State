@@ -3,11 +3,11 @@
 > Maintained autonomously via GitHub Actions. Updated every 6 hours.
 
 ## Live Operational Statistics
-- **Last Synchronized (UTC):** 2026-12-13T20:48:09.736062+00:00
-- **Active Anomalies (Today):** 5
-- **Pending Autonomous Tasks:** 5
-- **Historical Observations:** 65,892 rows across 2,188 hexagons
-- **Temporal Range:** 2026-10-20 to 2026-12-13
+- **Last Synchronized (UTC):** 2026-12-14T12:03:09.055356+00:00
+- **Active Anomalies (Today):** 3
+- **Pending Autonomous Tasks:** 3
+- **Historical Observations:** 68,378 rows across 2,213 hexagons
+- **Temporal Range:** 2026-10-20 to 2026-12-14
 
 ## Canonical Endpoints (Zero-Auth, Fastly Edge CDN)
 - [Active Anomaly Feed (JSON)](latest/anomalies.json): High-confidence 3-sigma cross-domain disruptions.
