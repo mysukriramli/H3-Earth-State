@@ -1,15 +1,31 @@
 # H3-Earth-State Full Situational Briefing
-Generated UTC: 2026-12-15T13:38:50.457063+00:00
-Active Anomaly Pool: 1 | Active Task Pool: 1
+Generated UTC: 2026-12-16T08:19:21.311712+00:00
+Active Anomaly Pool: 3 | Active Task Pool: 3
 
 ## Current High-Priority Autonomous Directives
-### [P0_CRITICAL] task_861625b2fffffff_20261215
-- **Target Hexagon:** `861625b2fffffff`
+### [P0_CRITICAL] task_866d00ae7ffffff_20261216
+- **Target Hexagon:** `866d00ae7ffffff`
 - **Anomaly Type:** Major Seismic Event
-- **Affected Infrastructure:** Karaginsky Gulf
-- **Objective:** INITIATE RAPID SEISMIC RESPONSE: Confirm structural integrity of critical infrastructure near [Karaginsky Gulf] (Hexagon: 861625b2fffffff). Magnitude 5.3 detected. Task high-resolution Synthetic Aperture Radar (SAR) pass.
+- **Affected Infrastructure:** 2017 Chiapas earthquake
+- **Objective:** INITIATE RAPID SEISMIC RESPONSE: Confirm structural integrity of critical infrastructure near [2017 Chiapas earthquake] (Hexagon: 866d00ae7ffffff). Magnitude 5.4 detected. Task high-resolution Synthetic Aperture Radar (SAR) pass.
 - **Required Capabilities:** `structural_damage_assessment, emergency_dispatch, orbital_radar_tasking`
+
+### [P2_ELEVATED] task_8635adcd7ffffff_20261216
+- **Target Hexagon:** `8635adcd7ffffff`
+- **Anomaly Type:** Major Seismic Event
+- **Affected Infrastructure:** Remote
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 8635adcd7ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
+
+### [P2_ELEVATED] task_864a6ec37ffffff_20261216
+- **Target Hexagon:** `864a6ec37ffffff`
+- **Anomaly Type:** Major Seismic Event
+- **Affected Infrastructure:** Remote
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 864a6ec37ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
 
 ## Active Physical & Political Disruptions
 
-- `861625b2fffffff` | **Major Seismic Event** | Quake: M5.3 | Thermal: 0.0 MW | Human Events: 0
+- `8635adcd7ffffff` | **Major Seismic Event** | Quake: M5.0 | Thermal: 0.0 MW | Human Events: 0
+- `866d00ae7ffffff` | **Major Seismic Event** | Quake: M5.4 | Thermal: 0.0 MW | Human Events: 0
+- `864a6ec37ffffff` | **Major Seismic Event** | Quake: M5.7 | Thermal: 0.0 MW | Human Events: 0
