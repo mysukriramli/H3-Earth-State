@@ -1,23 +1,15 @@
 # H3-Earth-State Full Situational Briefing
-Generated UTC: 2026-12-17T21:43:35.020551+00:00
-Active Anomaly Pool: 2 | Active Task Pool: 2
+Generated UTC: 2026-12-18T03:41:35.127097+00:00
+Active Anomaly Pool: 1 | Active Task Pool: 1
 
 ## Current High-Priority Autonomous Directives
-### [P2_ELEVATED] task_86d763187ffffff_20261217
-- **Target Hexagon:** `86d763187ffffff`
+### [P0_CRITICAL] task_8617564cfffffff_20261218
+- **Target Hexagon:** `8617564cfffffff`
 - **Anomaly Type:** Major Seismic Event
-- **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 86d763187ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
-- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
-
-### [P2_ELEVATED] task_86951899fffffff_20261217
-- **Target Hexagon:** `86951899fffffff`
-- **Anomaly Type:** Major Seismic Event
-- **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 86951899fffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
-- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
+- **Affected Infrastructure:** Karaginsky Gulf
+- **Objective:** INITIATE RAPID SEISMIC RESPONSE: Confirm structural integrity of critical infrastructure near [Karaginsky Gulf] (Hexagon: 8617564cfffffff). Magnitude 5.2 detected. Task high-resolution Synthetic Aperture Radar (SAR) pass.
+- **Required Capabilities:** `structural_damage_assessment, emergency_dispatch, orbital_radar_tasking`
 
 ## Active Physical & Political Disruptions
 
-- `86d763187ffffff` | **Major Seismic Event** | Quake: M5.0 | Thermal: 0.0 MW | Human Events: 0
-- `86951899fffffff` | **Major Seismic Event** | Quake: M5.1 | Thermal: 0.0 MW | Human Events: 0
+- `8617564cfffffff` | **Major Seismic Event** | Quake: M5.2 | Thermal: 0.0 MW | Human Events: 0
