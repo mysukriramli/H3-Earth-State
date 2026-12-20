@@ -1,31 +1,15 @@
 # H3-Earth-State Full Situational Briefing
-Generated UTC: 2026-12-19T20:49:04.882189+00:00
-Active Anomaly Pool: 3 | Active Task Pool: 3
+Generated UTC: 2026-12-20T03:20:56.895030+00:00
+Active Anomaly Pool: 1 | Active Task Pool: 1
 
 ## Current High-Priority Autonomous Directives
-### [P2_ELEVATED] task_866d2b7a7ffffff_20261219
-- **Target Hexagon:** `866d2b7a7ffffff`
+### [P2_ELEVATED] task_86dd7212fffffff_20261220
+- **Target Hexagon:** `86dd7212fffffff`
 - **Anomaly Type:** Major Seismic Event
 - **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 866d2b7a7ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
-- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
-
-### [P2_ELEVATED] task_866d2b79fffffff_20261219
-- **Target Hexagon:** `866d2b79fffffff`
-- **Anomaly Type:** Major Seismic Event
-- **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 866d2b79fffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
-- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
-
-### [P2_ELEVATED] task_86954838fffffff_20261219
-- **Target Hexagon:** `86954838fffffff`
-- **Anomaly Type:** Major Seismic Event
-- **Affected Infrastructure:** Remote
-- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 86954838fffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 86dd7212fffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
 - **Required Capabilities:** `telemetry_verification, sensor_recalibration`
 
 ## Active Physical & Political Disruptions
 
-- `866d2b7a7ffffff` | **Major Seismic Event** | Quake: M5.3 | Thermal: 0.0 MW | Human Events: 0
-- `866d2b79fffffff` | **Major Seismic Event** | Quake: M5.5 | Thermal: 0.0 MW | Human Events: 0
-- `86954838fffffff` | **Major Seismic Event** | Quake: M5.7 | Thermal: 0.0 MW | Human Events: 0
+- `86dd7212fffffff` | **Major Seismic Event** | Quake: M5.8 | Thermal: 0.0 MW | Human Events: 0
