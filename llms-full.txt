@@ -1,7 +1,23 @@
 # H3-Earth-State Full Situational Briefing
-Generated UTC: 2026-12-21T03:41:39.567801+00:00
-Active Anomaly Pool: 0 | Active Task Pool: 0
+Generated UTC: 2026-12-21T14:01:38.892128+00:00
+Active Anomaly Pool: 2 | Active Task Pool: 2
 
 ## Current High-Priority Autonomous Directives
+### [P0_CRITICAL] task_86b2742c7ffffff_20261221
+- **Target Hexagon:** `86b2742c7ffffff`
+- **Anomaly Type:** Major Seismic Event
+- **Affected Infrastructure:** Graneros, Tucumán, La Cocha, La Cocha Department
+- **Objective:** INITIATE RAPID SEISMIC RESPONSE: Confirm structural integrity of critical infrastructure near [Graneros, Tucumán, La Cocha, La Cocha Department] (Hexagon: 86b2742c7ffffff). Magnitude 5.0 detected. Task high-resolution Synthetic Aperture Radar (SAR) pass.
+- **Required Capabilities:** `structural_damage_assessment, emergency_dispatch, orbital_radar_tasking`
+
+### [P0_CRITICAL] task_862c0676fffffff_20261221
+- **Target Hexagon:** `862c0676fffffff`
+- **Anomaly Type:** Major Seismic Event
+- **Affected Infrastructure:** Sarımehmet Dam
+- **Objective:** INITIATE RAPID SEISMIC RESPONSE: Confirm structural integrity of critical infrastructure near [Sarımehmet Dam] (Hexagon: 862c0676fffffff). Magnitude 5.3 detected. Task high-resolution Synthetic Aperture Radar (SAR) pass.
+- **Required Capabilities:** `structural_damage_assessment, emergency_dispatch, orbital_radar_tasking`
+
 ## Active Physical & Political Disruptions
 
+- `86b2742c7ffffff` | **Major Seismic Event** | Quake: M5.0 | Thermal: 0.0 MW | Human Events: 0
+- `862c0676fffffff` | **Major Seismic Event** | Quake: M5.3 | Thermal: 0.0 MW | Human Events: 0
