@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-26T04:17:43.349764+00:00",
+    "generated_at": "2026-12-26T12:19:07.657483+00:00",
     "schema_version": "1.1.0",
     "license": "CC-BY-4.0",
     "repository": "H3-Earth-State",
@@ -14,36 +14,36 @@
   },
   "artifacts": {
     "latest/world_state.json": {
-      "sha256": "26adc3b7b172c834fa46af783473fb99e94ada31130299bca60db73249ca62c0",
-      "size_bytes": 505533
+      "sha256": "1ecff2ae3df20d054f35260f52539b922c64ca4189b4943f0e0358f031d1134d",
+      "size_bytes": 507393
     },
     "latest/anomalies.json": {
-      "sha256": "b45c681534d92e14f44e6f5577b0701bd30dc73726b1f68a68cb4bbeca87093c",
-      "size_bytes": 6
+      "sha256": "1ae2b74af1b938b7b8f6f2bc3db05ebebb81696fac39c5813254f501584b2083",
+      "size_bytes": 217
     },
     "latest/evals.jsonl": {
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "size_bytes": 0
+      "sha256": "893795e56ead9c93f0e0c530e93edc6da016112be81da6127f2df84dc5b086fd",
+      "size_bytes": 469
     },
     "latest/entities.jsonl": {
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "size_bytes": 0
+      "sha256": "0fda0ebb7a92b2c21586ee40dcd35ea5c1310f3e0972129b7654bab72e5b2589",
+      "size_bytes": 302
     },
     "latest/tasks.jsonl": {
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "size_bytes": 0
+      "sha256": "35d2270e0581a75a01b22f2922ffcc2c479f3c831f58c8f714aa02de982069cd",
+      "size_bytes": 690
     },
     "latest/embeddings.parquet": {
-      "sha256": "cc23e6793a858819a3d8b99b3cd196574c70d1ebe46e29d417f99936297a88d1",
-      "size_bytes": 23665
+      "sha256": "1822ff27f7f8cc7e8540b79b0c59a32a72ab4db05a5c8abca62d6856a1687898",
+      "size_bytes": 23878
     },
     "latest/health.json": {
-      "sha256": "c405a82819cf0d501505793ab909a1e4f6087030c7d85fe7ab9568d6b3a09ba7",
+      "sha256": "de37491601a808151b03e7d27e0ab1c06cc3622587c392ad85ab0030d394bd3b",
       "size_bytes": 332
     },
     "snapshots/year=2026/month=12/2026-12-26.parquet": {
-      "sha256": "6a2528d4a162d34097022affa3c3d6098fa8ef35e3b6273084eece2d52764910",
-      "size_bytes": 26907
+      "sha256": "44134a55b52ecb7cd4131ec8652966e5e3b1514579db76932e4439155081ad0b",
+      "size_bytes": 27013
     }
   }
 }
