@@ -3,10 +3,10 @@
 > Maintained autonomously via GitHub Actions. Updated every 6 hours.
 
 ## Live Operational Statistics
-- **Last Synchronized (UTC):** 2026-12-29T01:27:05.708814+00:00
-- **Active Anomalies (Today):** 0
-- **Pending Autonomous Tasks:** 0
-- **Historical Observations:** 110,961 rows across 2,754 hexagons
+- **Last Synchronized (UTC):** 2026-12-29T14:26:19.876145+00:00
+- **Active Anomalies (Today):** 2
+- **Pending Autonomous Tasks:** 2
+- **Historical Observations:** 110,980 rows across 2,768 hexagons
 - **Temporal Range:** 2026-10-20 to 2026-12-29
 
 ## Canonical Endpoints (Zero-Auth, Fastly Edge CDN)
