@@ -1,8 +1,3 @@
 [
-	{"h3_res6_id":"862e0ac47ffffff","anomaly_date":"2026-12-30","human_event_count":0,"max_thermal_intensity_mw":0.0,"max_seismic_magnitude":5.1,"dominant_cameo_event_code":null,"anomaly_type":"Major Seismic Event"},
-	{"h3_res6_id":"86b350617ffffff","anomaly_date":"2026-12-30","human_event_count":0,"max_thermal_intensity_mw":0.0,"max_seismic_magnitude":6.0,"dominant_cameo_event_code":null,"anomaly_type":"Major Seismic Event"},
-	{"h3_res6_id":"869eab8dfffffff","anomaly_date":"2026-12-30","human_event_count":0,"max_thermal_intensity_mw":0.0,"max_seismic_magnitude":5.1,"dominant_cameo_event_code":null,"anomaly_type":"Major Seismic Event"},
-	{"h3_res6_id":"869a048dfffffff","anomaly_date":"2026-12-30","human_event_count":0,"max_thermal_intensity_mw":0.0,"max_seismic_magnitude":5.4,"dominant_cameo_event_code":null,"anomaly_type":"Major Seismic Event"},
-	{"h3_res6_id":"86ce4664fffffff","anomaly_date":"2026-12-30","human_event_count":0,"max_thermal_intensity_mw":0.0,"max_seismic_magnitude":5.0,"dominant_cameo_event_code":null,"anomaly_type":"Major Seismic Event"},
-	{"h3_res6_id":"86870e85fffffff","anomaly_date":"2026-12-30","human_event_count":0,"max_thermal_intensity_mw":0.0,"max_seismic_magnitude":5.1,"dominant_cameo_event_code":null,"anomaly_type":"Major Seismic Event"}
+	{"h3_res6_id":"868dac487ffffff","anomaly_date":"2026-12-31","human_event_count":0,"max_thermal_intensity_mw":0.0,"max_seismic_magnitude":6.0,"dominant_cameo_event_code":null,"anomaly_type":"Major Seismic Event"}
 ]
