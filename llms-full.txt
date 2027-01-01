@@ -1,7 +1,23 @@
 # H3-Earth-State Full Situational Briefing
-Generated UTC: 2027-01-01T05:01:44.721837+00:00
-Active Anomaly Pool: 0 | Active Task Pool: 0
+Generated UTC: 2027-01-01T14:24:20.726806+00:00
+Active Anomaly Pool: 2 | Active Task Pool: 2
 
 ## Current High-Priority Autonomous Directives
+### [P2_ELEVATED] task_869f05b8fffffff_20270101
+- **Target Hexagon:** `869f05b8fffffff`
+- **Anomaly Type:** Major Seismic Event
+- **Affected Infrastructure:** Remote
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 869f05b8fffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
+
+### [P2_ELEVATED] task_86da63907ffffff_20270101
+- **Target Hexagon:** `86da63907ffffff`
+- **Anomaly Type:** Major Seismic Event
+- **Affected Infrastructure:** Remote
+- **Objective:** ROUTINE SENSOR AUDIT: Anomaly registered in Hexagon 86da63907ffffff near [unpopulated/remote region]. Cross-verify secondary satellite passes to confirm signal validity.
+- **Required Capabilities:** `telemetry_verification, sensor_recalibration`
+
 ## Active Physical & Political Disruptions
 
+- `869f05b8fffffff` | **Major Seismic Event** | Quake: M5.0 | Thermal: 0.0 MW | Human Events: 0
+- `86da63907ffffff` | **Major Seismic Event** | Quake: M5.1 | Thermal: 0.0 MW | Human Events: 0
